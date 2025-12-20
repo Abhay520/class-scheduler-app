@@ -1,0 +1,29 @@
+{
+  "name": "class-scheduler-api",
+  "version": "1.0.0",
+  "description": "api to keep track of class schedules and book orders",
+  "license": "ISC",
+  "author": "Panchoo",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "npx tsx --env-file=config/.env app.ts"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "body-parser": "^2.2.1",
+    "express": "^5.2.1",
+    "express-rate-limit": "^8.2.1",
+    "express-session": "^1.18.2",
+    "jsonwebtoken": "^9.0.3",
+    "memorystore": "^1.6.7",
+    "mongoose": "^9.0.2",
+    "typescript": "^5.9.3"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/express-session": "^1.18.2",
+    "@types/jsonwebtoken": "^9.0.10"
+  }
+}
